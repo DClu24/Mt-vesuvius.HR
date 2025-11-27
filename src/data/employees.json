@@ -1,0 +1,15 @@
+[
+    {
+        "id": "seed-hr-1",
+        "fullName": "Alex Rivers",
+        "email": "hr@vesuvius.com",
+        "password": "password123",
+        "role": "hr",
+        "department": "Human Resources",
+        "position": "HR Manager",
+        "startDate": "2023-11-01",
+        "phone": "555-0100",
+        "emergencyContact": "Pat Rivers - 555-9900",
+        "notes": "Seed HR user"
+    }
+]
